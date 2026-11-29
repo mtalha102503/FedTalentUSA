@@ -325,6 +325,11 @@ export default function RootLayout({
             gtag('js', new Date());
             gtag('config', 'G-2BE68KTVRR');`}
         </Script>
+        {/* RevBid Site Script — fills the revbid-* ad placeholders on every page (website ID 24572) */}
+        <Script
+          src="//prebid.revbid.net/24572/revbid.js"
+          strategy="afterInteractive"
+        />
         <RouteProgress />
         <Navbar />
         <main className="flex-1">{children}</main>

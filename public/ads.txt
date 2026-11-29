@@ -1628,3 +1628,19 @@ zetaglobal.net, 633, RESELLER
 video.unrulymedia.com, 2148207460, RESELLER
 pubmatic.com, 158154, RESELLER, 5d62403b186f2ace
 xandr.com, 13799, RESELLER
+# RevBid + VDO
+vdo.ai, 20161, DIRECT
+improvedigital.com, 2918, DIRECT
+minutemedia.com, 01m3ydhbx2wz, DIRECT
+smaato.com, 1100060574, RESELLER, 07bcf65f187117b4
+e-planning.net,6e8c3f6ec28f15ef,DIRECT,c1ba615865ed87b2
+adagio.io, 1442, RESELLER
+adsmovil.com, JKHGrlkjds90, DIRECT
+trustedstack.com, TS42L3GWW, DIRECT
+richaudience.com, 1fsNorHWpU, RESELLER
+apester.com, 11103, DIRECT
+thebrave.io, 1234586, RESELLER, c25b2154543746ac
+nobid.io, 219137, DIRECT
+flashb.id, 22a897ca-8cd1-59a3-b4d5-a3cd7a23486b, DIRECT
+152media.info, 152M166, RESELLER
+lunamedia.io, 6381f48c-46a9-43f7-8264-202a651be2a9, DIRECT, 524ecb396915caaf
