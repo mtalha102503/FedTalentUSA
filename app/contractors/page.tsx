@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import RankingTable from "../RankingTable";
 import { getIndex } from "@/lib/data";
-import { RevBidSkyscraper } from "@/components/RevBidAds";
+import {
+  RevBidLeaderboard,
+  RevBidMobileBanner,
+  RevBidMpu,
+  RevBidSkyscraper,
+} from "@/components/RevBidAds";
 
 export const metadata: Metadata = {
   title: "Top 1,000 Federal Contractors by FY2025 Contract Value",
@@ -45,10 +50,13 @@ export default async function ContractorsPage() {
         its USAspending recipient records. Click any company for its yearly
         trend, agency/state/industry splits and contract awards.
       </p>
+      <RevBidLeaderboard />
       <RevBidSkyscraper />
       <div className="mt-6">
         <RankingTable entries={index} pageSize={50} />
       </div>
+      <RevBidMpu />
+      <RevBidMobileBanner />
       <p className="mt-4 text-xs text-slate-500">
         Source: USAspending.gov. Totals are contract obligations; see{" "}
         <a href="/about" className="text-blue-700 hover:underline">

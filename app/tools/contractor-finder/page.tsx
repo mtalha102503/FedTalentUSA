@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import {
+  RevBidLeaderboard,
+  RevBidMobileBanner,
+  RevBidMpu,
+} from "@/components/RevBidAds";
 import { getContractor, getIndex } from "@/lib/data";
 import FinderClient, {
   type FinderEntry,
@@ -132,6 +137,7 @@ export default async function ContractorFinderPage() {
         set-aside status — then open any company for its full profile with
         yearly trend, splits and awards.
       </p>
+      <RevBidLeaderboard />
       <div className="mt-6 rounded-lg border border-amber-200 bg-amber-50 p-5">
         <p className="font-semibold text-slate-900">
           What this finder covers — and what it does not
@@ -159,6 +165,8 @@ export default async function ContractorFinderPage() {
       <div className="mt-6">
         <FinderClient entries={entries} options={options} />
       </div>
+      <RevBidMpu />
+      <RevBidMobileBanner />
       <p className="mt-4 text-xs text-slate-500">
         Source: USAspending.gov. Totals are prime contract obligations; see{" "}
         <Link href="/about" className="text-blue-700 hover:underline">
