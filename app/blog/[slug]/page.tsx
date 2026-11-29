@@ -6,6 +6,7 @@ import {
   RevBidHalfPage,
   RevBidLeaderboard,
   RevBidMpu,
+  RevBidSkyscraper,
 } from "@/components/RevBidAds";
 import TopFederalContractorsContent from "@/lib/blog/posts/top-federal-contractors";
 import HowToGetGovernmentContractsContent from "@/lib/blog/posts/how-to-get-government-contracts";
@@ -128,97 +129,110 @@ export default async function BlogPostPage({
   };
 
   return (
-    <section className="mx-auto max-w-3xl px-4 py-10">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
-      <nav className="text-sm text-slate-500">
-        <Link href="/" className="hover:text-blue-700">
-          Home
-        </Link>{" "}
-        /{" "}
-        <Link href="/blog" className="hover:text-blue-700">
-          Blog
-        </Link>{" "}
-        / <span className="text-slate-800">{post.tags[0]}</span>
-      </nav>
-      <h1 className="mt-3 text-3xl font-bold leading-tight text-slate-900 md:text-4xl">
-        {post.title}
-      </h1>
-      <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-slate-500">
-        <Link
-          href={AUTHOR.path}
-          className="flex items-center gap-2 font-medium text-slate-700 hover:text-blue-700"
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={AUTHOR.image}
-            alt={AUTHOR.name}
-            width={28}
-            height={28}
-            className="h-7 w-7 rounded-full object-cover"
+    <div className="mx-auto max-w-7xl px-4 py-10">
+      <div className="grid gap-8 xl:grid-cols-[160px_minmax(0,1fr)_300px]">
+        <aside className="hidden self-start xl:block">
+          <div className="sticky top-24">
+            <RevBidSkyscraper />
+          </div>
+        </aside>
+        <section className="mx-auto w-full max-w-3xl">
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
           />
-          By {AUTHOR.name}
-        </Link>
-        <span>·</span>
-        <span>Published {formatDate(post.datePublished)}</span>
-        <span>·</span>
-        <span>{post.readingMinutes} min read</span>
-      </div>
-      <RevBidLeaderboard />
-      <div className="mt-8">
-        <Content />
-      </div>
-      <RevBidMpu />
-      <section className="mt-10 flex gap-4 rounded-xl border border-slate-200 bg-slate-50 p-5">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={AUTHOR.image}
-          alt={AUTHOR.name}
-          width={64}
-          height={64}
-          className="h-16 w-16 shrink-0 rounded-full object-cover"
-        />
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-            Written by
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+          />
+          <nav className="text-sm text-slate-500">
+            <Link href="/" className="hover:text-blue-700">
+              Home
+            </Link>{" "}
+            /{" "}
+            <Link href="/blog" className="hover:text-blue-700">
+              Blog
+            </Link>{" "}
+            / <span className="text-slate-800">{post.tags[0]}</span>
+          </nav>
+          <h1 className="mt-3 text-3xl font-bold leading-tight text-slate-900 md:text-4xl">
+            {post.title}
+          </h1>
+          <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-slate-500">
+            <Link
+              href={AUTHOR.path}
+              className="flex items-center gap-2 font-medium text-slate-700 hover:text-blue-700"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={AUTHOR.image}
+                alt={AUTHOR.name}
+                width={28}
+                height={28}
+                className="h-7 w-7 rounded-full object-cover"
+              />
+              By {AUTHOR.name}
+            </Link>
+            <span>·</span>
+            <span>Published {formatDate(post.datePublished)}</span>
+            <span>·</span>
+            <span>{post.readingMinutes} min read</span>
+          </div>
+          <RevBidLeaderboard />
+          <div className="mt-8">
+            <Content />
+          </div>
+          <RevBidMpu />
+          <section className="mt-10 flex gap-4 rounded-xl border border-slate-200 bg-slate-50 p-5">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={AUTHOR.image}
+              alt={AUTHOR.name}
+              width={64}
+              height={64}
+              className="h-16 w-16 shrink-0 rounded-full object-cover"
+            />
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+                Written by
+              </p>
+              <Link
+                href={AUTHOR.path}
+                className="mt-0.5 block font-bold text-slate-900 hover:text-blue-700"
+              >
+                {AUTHOR.name}
+              </Link>
+              <p className="text-sm font-medium text-blue-700">{AUTHOR.role}</p>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                {AUTHOR.bioShort}
+              </p>
+              <Link
+                href={AUTHOR.path}
+                className="mt-2 inline-block text-sm font-semibold text-blue-700 hover:underline"
+              >
+                More from {AUTHOR.name} →
+              </Link>
+            </div>
+          </section>
+          <p className="mt-10 border-t border-slate-200 pt-6">
+            <Link
+              href="/blog"
+              className="text-sm font-medium text-blue-700 hover:underline"
+            >
+              ← Back to the blog
+            </Link>
           </p>
-          <Link
-            href={AUTHOR.path}
-            className="mt-0.5 block font-bold text-slate-900 hover:text-blue-700"
-          >
-            {AUTHOR.name}
-          </Link>
-          <p className="text-sm font-medium text-blue-700">{AUTHOR.role}</p>
-          <p className="mt-2 text-sm leading-relaxed text-slate-600">
-            {AUTHOR.bioShort}
-          </p>
-          <Link
-            href={AUTHOR.path}
-            className="mt-2 inline-block text-sm font-semibold text-blue-700 hover:underline"
-          >
-            More from {AUTHOR.name} →
-          </Link>
-        </div>
-      </section>
-      <RevBidHalfPage />
-      <p className="mt-10 border-t border-slate-200 pt-6">
-        <Link
-          href="/blog"
-          className="text-sm font-medium text-blue-700 hover:underline"
-        >
-          ← Back to the blog
-        </Link>
-      </p>
-    </section>
+        </section>
+        <aside className="hidden self-start xl:block">
+          <div className="sticky top-24">
+            <RevBidHalfPage />
+          </div>
+        </aside>
+      </div>
+    </div>
   );
 }
