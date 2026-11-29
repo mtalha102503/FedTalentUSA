@@ -1,6 +1,8 @@
 // RevBid ad units — fedtalentusa.com, website ID 24572 (dashboard: revbid.net/website/24572).
 // The Site Script in app/layout.tsx fills these <div> placeholders; the divs do
 // nothing without it. IDs and data-placement-id must match the dashboard exactly.
+// Note (2026-11-29): the first deploy of this install failed in prebuild because
+// the Supabase project was auto-paused (ENOTFOUND); the install itself was fine.
 // Each placement can serve several sizes; the min-width/min-height below is the
 // smallest size that placement can serve (per the dashboard). The wrapper clips
 // any overflow on narrow screens so a wide unit never breaks mobile layout.
