@@ -2,12 +2,6 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getAllBlogSlugs, getBlogPost, AUTHOR } from "@/lib/blog";
-import {
-  RevBidHalfPage,
-  RevBidLeaderboard,
-  RevBidMpu,
-  RevBidSkyscraper,
-} from "@/components/RevBidAds";
 import TopFederalContractorsContent from "@/lib/blog/posts/top-federal-contractors";
 import HowToGetGovernmentContractsContent from "@/lib/blog/posts/how-to-get-government-contracts";
 import HubzoneContent from "@/lib/blog/posts/hubzone";
@@ -130,13 +124,7 @@ export default async function BlogPostPage({
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10">
-      <div className="grid gap-8 xl:grid-cols-[160px_minmax(0,1fr)_300px]">
-        <aside className="hidden self-start xl:block">
-          <div className="sticky top-24">
-            <RevBidSkyscraper />
-          </div>
-        </aside>
-        <section className="mx-auto w-full max-w-3xl">
+      <section className="mx-auto w-full max-w-3xl">
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
@@ -182,11 +170,9 @@ export default async function BlogPostPage({
             <span>·</span>
             <span>{post.readingMinutes} min read</span>
           </div>
-          <RevBidLeaderboard />
           <div className="mt-8">
             <Content />
           </div>
-          <RevBidMpu />
           <section className="mt-10 flex gap-4 rounded-xl border border-slate-200 bg-slate-50 p-5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -226,13 +212,7 @@ export default async function BlogPostPage({
               ← Back to the blog
             </Link>
           </p>
-        </section>
-        <aside className="hidden self-start xl:block">
-          <div className="sticky top-24">
-            <RevBidHalfPage />
-          </div>
-        </aside>
-      </div>
+      </section>
     </div>
   );
 }

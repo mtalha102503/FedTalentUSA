@@ -2,12 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import RankingTable from "./RankingTable";
 import { formatUSD, formatUSDCompact, getIndex, getSiteStats } from "@/lib/data";
-import {
-  RevBidBillboard,
-  RevBidLeaderboard,
-  RevBidMobileBanner,
-  RevBidMpu,
-} from "@/components/RevBidAds";
 
 export const metadata: Metadata = {
   title: "Top Federal Contractors, Ranked by Real Contract Data",
@@ -95,8 +89,6 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <RevBidLeaderboard />
-
       <section className="mx-auto max-w-6xl px-4 py-10">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <StatCard
@@ -120,8 +112,6 @@ export default async function HomePage() {
             sub="Individual awards across the top 1,000"
           />
         </div>
-
-        <RevBidMpu />
 
         <div className="mt-10 rounded-lg border border-blue-200 bg-blue-50 p-5">
           <p className="font-semibold text-slate-900">
@@ -162,7 +152,6 @@ export default async function HomePage() {
           </Link>
         </div>
 
-        <RevBidBillboard />
         <h2 className="mt-12 text-2xl font-bold text-slate-900">
           Top 50 federal contractors by FY2025 contract value
         </h2>
@@ -183,7 +172,6 @@ export default async function HomePage() {
             View all 1,000 contractors
           </Link>
         </div>
-        <RevBidMobileBanner />
         <p className="mt-4 text-xs text-slate-500">
           Source: USAspending.gov, the official source for U.S. federal
           spending data. Totals are contract obligations; negative totals, where

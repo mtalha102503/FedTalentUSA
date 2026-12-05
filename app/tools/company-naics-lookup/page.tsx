@@ -1,11 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  RevBidLeaderboard,
-  RevBidMobileBanner,
-  RevBidMpu,
-} from "@/components/RevBidAds";
-import {
   displayCompanyName,
   displayHQ,
   formatUSD,
@@ -182,8 +177,6 @@ export default async function CompanyNaicsLookupPage({
           </li>
         </ul>
       </div>
-
-      <RevBidLeaderboard />
 
       {/* Result view */}
       {slug && contractor && (
@@ -505,8 +498,6 @@ export default async function CompanyNaicsLookupPage({
           </p>
         </div>
       )}
-      <RevBidMpu />
-      <RevBidMobileBanner />
     </section>
   );
 }

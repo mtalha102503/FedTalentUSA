@@ -1,11 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Fragment } from "react";
-import {
-  RevBidLeaderboard,
-  RevBidMobileBanner,
-  RevBidMpu,
-} from "@/components/RevBidAds";
 import { blogPosts, AUTHOR } from "@/lib/blog";
 
 export const metadata: Metadata = {
@@ -62,7 +57,6 @@ export default function BlogListingPage() {
         site&apos;s own ranking database — no estimates, no borrowed
         totals from other sites&apos; scopes.
       </p>
-      <RevBidLeaderboard />
       <div className="mt-8 space-y-6">
         {sortedPosts.map((p, i) => (
           <Fragment key={p.slug}>
@@ -107,11 +101,9 @@ export default function BlogListingPage() {
               </Link>
             </p>
           </article>
-          {i === 4 && <RevBidMpu />}
           </Fragment>
         ))}
       </div>
-      <RevBidMobileBanner />
     </section>
   );
 }

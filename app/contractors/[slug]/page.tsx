@@ -2,12 +2,6 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import {
-  RevBidBillboard,
-  RevBidLeaderboard,
-  RevBidMobileBanner,
-  RevBidMpu,
-} from "@/components/RevBidAds";
-import {
   displayBusinessType,
   displayCompanyName,
   displayDate,
@@ -202,8 +196,6 @@ export default async function ContractorPage({
         {hq ? <> · Headquarters: {hq}</> : null}
       </p>
 
-      <RevBidLeaderboard />
-
       <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <StatCard label="FY2025 contract value" value={formatUSD(fy2025)} sub="Oct 1, 2024 – Sep 30, 2025" />
         <StatCard label="FY2024 contract value" value={fy2024 != null ? formatUSD(fy2024) : "—"} />
@@ -214,8 +206,6 @@ export default async function ContractorPage({
           sub={topAgency ? formatUSD(topAgency.amount) : undefined}
         />
       </div>
-
-      <RevBidMpu />
 
       <h2 className="mt-10 text-2xl font-bold text-slate-900">Company profile</h2>
       <dl className="mt-4 divide-y divide-slate-100 rounded-lg border border-slate-200 text-sm">
@@ -309,8 +299,6 @@ export default async function ContractorPage({
         <SplitTable title="Top product & service codes (PSC)" rows={c.splits.psc} />
       </div>
 
-      <RevBidBillboard />
-
       <h2 className="mt-10 text-2xl font-bold text-slate-900">Contract awards</h2>
       <p className="mt-2 text-sm text-slate-600">
         Up to 20 awards with activity in FY2025, newest start date first.
@@ -396,8 +384,6 @@ export default async function ContractorPage({
             NAICS and PSC are not reported for these awards in USAspending.
           </p>
         )}
-
-      <RevBidMobileBanner />
 
       <p className="mt-8 text-xs text-slate-500">
         Source: USAspending.gov. Company totals are sums of all contract
