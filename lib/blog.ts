@@ -521,6 +521,58 @@ export const blogPosts: BlogPostMeta[] = [
       },
     ],
   },
+  {
+    slug: "how-to-get-on-oasis-plus",
+    title: "How to Get on OASIS+ (2026): A Small Business Guide to GSA's Continuously Open Contract",
+    excerpt:
+      "OASIS+ reopened on January 12, 2026 with 13 domains and no proposal deadline. This guide covers the six solicitations, the 36-point self-score, the five-project rule, and how small firms get on GSA's professional-services vehicle — with the $5.24B Amentum award as proof the vehicle pays.",
+    datePublished: "2026-12-08",
+    dateModified: "2026-12-08",
+    readingMinutes: 11,
+    tags: ["OASIS+", "GSA", "Small Business Contracting"],
+    faqs: [
+      {
+        question: "What is OASIS+?",
+        answer: "OASIS+ — One Acquisition Solution for Integrated Services Plus — is the General Services Administration's governmentwide multiple-award contract for non-IT professional services. It is a family of six indefinite-delivery, indefinite-quantity (IDIQ) contracts, five reserved for small businesses and one unrestricted, organized into 13 service domains. Agencies order services through task orders competed among the contract holders in the relevant domain.",
+      },
+      {
+        question: "How do I get on OASIS+?",
+        answer: "In four moves: first, register your business on SAM.gov and keep the registration active. Second, self-score your firm against Attachment J.P-1, the Domain Qualifications Matrix and Scorecards, for each domain you want. Third, assemble up to five Qualifying Projects per domain with the documentation the solicitation requires. Fourth, register and submit your offer through the OASIS+ Symphony Portal at oasis.app.cloud.gov. There is no proposal deadline — the solicitations have been continuously open since January 12, 2026.",
+      },
+      {
+        question: "What score do I need to get on OASIS+?",
+        answer: "Small business and socioeconomic contracts require 36 out of 50 credits per domain. Unrestricted requires 42 out of 50, and 45 out of 50 for the Enterprise Solutions domain. The score comes from your Qualifying Projects, federal experience, business systems and certifications, as set out in Attachment J.P-1. GSA recommends doing the self-scoring exercise before you submit anything.",
+      },
+      {
+        question: "Is OASIS+ still open? Is there a deadline?",
+        answer: "Yes, it is open, and there is no proposal deadline. GSA reopened all six solicitations on January 12, 2026 under Amendment 0008 (Amendment 0009, issued July 7, 2026, is the current amendment) and intends to keep them continuously open for rolling admissions. SAM.gov shows a January 11, 2027 date on the notice, but that is the notice's administrative date, not a submission deadline — the solicitation text states there is no fixed timeline for award, and that GSA will give public notice before closing any domain or solicitation.",
+      },
+      {
+        question: "What are the 13 OASIS+ domains?",
+        answer: "Management and Advisory, Technical and Engineering, Research and Development, Intelligence Services, Enterprise Solutions, Environmental, Facilities, Logistics, Business Administration, Financial Services, Human Capital, Marketing and Public Relations, and Social Services. The last five were added in Phase II. Enterprise Solutions exists only on the Unrestricted contract, so the small business families carry 12 domains.",
+      },
+      {
+        question: "What is a Qualifying Project (QP)?",
+        answer: "A Qualifying Project is a past project you submit as proof you can do the work in a domain — a single contract, task order, blanket purchase agreement call, basic ordering agreement order, Other Transaction award, or a collection of task orders. It must be for services, meet the minimum average annual value for that domain, be ongoing with at least six months of performance or completed within the window the solicitation defines, and carry no record of negative past performance. You may submit up to five distinct QPs per domain.",
+      },
+      {
+        question: "How much past work do I need to qualify?",
+        answer: "It depends on the domain: each domain sets its own minimum average annual value for Qualifying Projects in Attachment J.P-1 — GSA's guide uses at least $500,000 average annual value for relevant work in the Technical and Engineering domain as the example. Federal Experience Projects, which are optional and add credits, need a minimum average annual value of $250,000. Projects submitted in a protege's name need only meet 50% of the minimum average annual value for QPs, or $125,000 for FEPs.",
+      },
+      {
+        question: "Can a small business really win OASIS+ task orders?",
+        answer: "Yes — that is what the five small business families are for. In those families you compete only against other small firms: the $5.24 billion Amentum ICBM task order was awarded under OASIS+, but Amentum is a large business in the unrestricted space. Small firms win by getting on the right family first, then competing for task orders inside their domains. Admission alone wins nothing; each task order is its own competition.",
+      },
+      {
+        question: "Does it cost anything to get on OASIS+?",
+        answer: "GSA charges no fee to submit a proposal, and SAM.gov registration is free. The real cost is your own time: gathering project records, documenting relevance, and preparing the submission. Anyone charging you a fee just to register on SAM.gov is selling you a service you can do yourself for free — the same warning applies here as with every federal program on this site.",
+      },
+      {
+        question: "What happens after I get on OASIS+?",
+        answer: "You become eligible to compete for task orders in the domains you hold, and only in those domains — so choose domains you can actually evidence. Keep your SAM.gov registration active, watch for task order solicitations in your domains, and remember that existing holders can add domains when eligible. If GSA decides to close a domain or solicitation, it must give public notice first.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {

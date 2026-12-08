@@ -12,6 +12,7 @@ import NasaClps2Content from "@/lib/blog/posts/nasa-clps-2-lunar-delivery-contra
 import SbaVeteranContractingGoal10PercentContent from "@/lib/blog/posts/sba-veteran-contracting-goal-10-percent";
 import MasRefresh34Content from "@/lib/blog/posts/gsa-mas-refresh-34";
 import SewipContractContent from "@/lib/blog/posts/sewip-contract";
+import HowToGetOnOasisPlusContent from "@/lib/blog/posts/how-to-get-on-oasis-plus";
 
 export const dynamicParams = false;
 
@@ -26,6 +27,7 @@ const COMPONENTS: Record<string, React.ComponentType> = {
   "sba-veteran-contracting-goal-10-percent": SbaVeteranContractingGoal10PercentContent,
   "gsa-mas-refresh-34": MasRefresh34Content,
   "sewip-contract": SewipContractContent,
+  "how-to-get-on-oasis-plus": HowToGetOnOasisPlusContent,
 };
 
 export async function generateStaticParams() {
