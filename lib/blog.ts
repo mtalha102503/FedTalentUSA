@@ -128,7 +128,7 @@ export const blogPosts: BlogPostMeta[] = [
     datePublished: "2026-11-02",
     dateModified: "2026-11-02",
     readingMinutes: 14,
-    tags: ["HUBZone", "Small Business Programs", "SBA Certification"],
+    tags: ["HUBZone", "Small Business Programs", "SBA Certification", "Small Business Contracting"],
     faqs: [
       {
         question: "What is a HUBZone?",
@@ -222,7 +222,7 @@ export const blogPosts: BlogPostMeta[] = [
     datePublished: "2026-11-06",
     dateModified: "2026-11-06",
     readingMinutes: 14,
-    tags: ["8(a) Certification", "SBA Certification", "Small Business Programs"],
+    tags: ["8(a) Certification", "SBA Certification", "Small Business Programs", "Small Business Contracting"],
     faqs: [
       {
         question: "How long does 8(a) certification last?",
@@ -284,7 +284,7 @@ export const blogPosts: BlogPostMeta[] = [
     datePublished: "2026-11-07",
     dateModified: "2026-11-07",
     readingMinutes: 8,
-    tags: ["Golden Dome", "Space Data Network", "Viasat"],
+    tags: ["Golden Dome", "Space Data Network", "Viasat", "Space"],
     faqs: [
       {
         question: "How much is Viasat actually getting under this contract?",
@@ -326,7 +326,7 @@ export const blogPosts: BlogPostMeta[] = [
     datePublished: "2026-11-08",
     dateModified: "2026-11-08",
     readingMinutes: 11,
-    tags: ["NASA CLPS", "Moon Base", "Federal Contractors"],
+    tags: ["NASA CLPS", "Moon Base", "Federal Contractors", "Space"],
     faqs: [
       {
         question: "What is NASA CLPS 2?",
@@ -420,7 +420,7 @@ export const blogPosts: BlogPostMeta[] = [
     datePublished: "2026-11-17",
     dateModified: "2026-11-17",
     readingMinutes: 14,
-    tags: ["GSA MAS", "Federal Contracts", "Policy News"],
+    tags: ["GSA MAS", "Federal Contracts", "Policy News", "GSA"],
     faqs: [
       {
         question: "What is the deadline to accept the MAS Refresh 34 mass modification?",
@@ -581,7 +581,7 @@ export const blogPosts: BlogPostMeta[] = [
     datePublished: "2026-12-09",
     dateModified: "2026-12-09",
     readingMinutes: 20,
-    tags: ["Continuing Resolution", "Government Shutdown", "Federal Contracts"],
+    tags: ["Continuing Resolution", "Government Shutdown", "Federal Contracts", "Golden Dome"],
     faqs: [
       {
         question: "What is a continuing resolution?",
