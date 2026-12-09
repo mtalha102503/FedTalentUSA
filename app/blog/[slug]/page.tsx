@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getAllBlogSlugs, getBlogPost, AUTHOR } from "@/lib/blog";
+import { getAllBlogSlugs, getBlogPost, getRelatedPosts, AUTHOR } from "@/lib/blog";
 import TopFederalContractorsContent from "@/lib/blog/posts/top-federal-contractors";
 import HowToGetGovernmentContractsContent from "@/lib/blog/posts/how-to-get-government-contracts";
 import HubzoneContent from "@/lib/blog/posts/hubzone";
@@ -86,6 +86,7 @@ export default async function BlogPostPage({
   const post = getBlogPost(slug);
   const Content = COMPONENTS[slug];
   if (!post || !Content) notFound();
+  const relatedPosts = getRelatedPosts(slug);
 
   const url = `https://fedtalentusa.com/blog/${slug}`;
   const articleJsonLd = {
@@ -206,6 +207,29 @@ export default async function BlogPostPage({
               >
                 More from {AUTHOR.name} →
               </Link>
+            </div>
+          </section>
+          <section className="mt-12 border-t border-slate-200 pt-8">
+            <h2 className="text-xl font-bold text-slate-900">Related articles</h2>
+            <div className="mt-5 space-y-4">
+              {relatedPosts.map((related) => (
+                <Link
+                  key={related.slug}
+                  href={`/blog/${related.slug}`}
+                  className="group block rounded-xl border border-slate-200 p-4 hover:border-blue-300 hover:bg-blue-50/30"
+                >
+                  <span className="block font-semibold text-slate-900 group-hover:text-blue-700">
+                    {related.title}
+                  </span>
+                  <span className="mt-1 block text-sm text-slate-600">
+                    {related.excerpt}
+                  </span>
+                  <span className="mt-2 block text-xs text-slate-500">
+                    Published {formatDate(related.datePublished)} ·{" "}
+                    {related.readingMinutes} min read · {related.tags[0]}
+                  </span>
+                </Link>
+              ))}
             </div>
           </section>
           <p className="mt-10 border-t border-slate-200 pt-6">

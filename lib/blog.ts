@@ -635,6 +635,28 @@ export function getAllBlogSlugs(): string[] {
   return blogPosts.map((p) => p.slug);
 }
 
+// Related articles: score every other post by shared tags (case-insensitive),
+// tiebreak by most recent datePublished. Always returns exactly `count`
+// posts (fills with the most recent others when fewer than `count` share a
+// tag). Never returns the current post itself.
+export function getRelatedPosts(slug: string, count = 3): BlogPostMeta[] {
+  const current = getBlogPost(slug);
+  const currentTags = new Set(
+    (current?.tags ?? []).map((t) => t.toLowerCase())
+  );
+  const scored = blogPosts
+    .filter((p) => p.slug !== slug)
+    .map((p) => ({
+      post: p,
+      shared: p.tags.filter((t) => currentTags.has(t.toLowerCase())).length,
+    }));
+  scored.sort((a, b) => {
+    if (b.shared !== a.shared) return b.shared - a.shared;
+    return b.post.datePublished.localeCompare(a.post.datePublished);
+  });
+  return scored.slice(0, count).map((s) => s.post);
+}
+
 export interface AuthorInfo {
   name: string;
   slug: string;
