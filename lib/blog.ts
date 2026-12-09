@@ -573,6 +573,58 @@ export const blogPosts: BlogPostMeta[] = [
       },
     ],
   },
+  {
+    slug: "continuing-resolution-2026",
+    title: "Continuing Resolution 2026: What the March 19, 2027 Extension Means for Federal Contractors",
+    excerpt:
+      "Congress is about to fund the government through March 19, 2027 under a continuing resolution. This guide explains what the CR means for federal contractors — which work keeps getting paid, which awards slip, and what happens if the money lapses on December 12.",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    readingMinutes: 20,
+    tags: ["Continuing Resolution", "Government Shutdown", "Federal Contracts"],
+    faqs: [
+      {
+        question: "What is a continuing resolution?",
+        answer: "A continuing resolution, or CR, is a temporary funding law Congress passes when it has not finished the regular appropriations bills by the start of the fiscal year. Instead of setting new funding levels account by account, a CR generally lets agencies keep doing what they did last year, at last year's rate, under last year's terms, until a stated date. The December 2026 CR would fund the government at fiscal year 2026 levels through March 19, 2027.",
+      },
+      {
+        question: "How long does the December 2026 continuing resolution last?",
+        answer: "Through March 19, 2027, if it becomes law. The CR amends the current funding law, P.L. 119-103, by replacing its December 11, 2026 expiration date with March 19, 2027. Funding for any agency ends sooner if Congress enacts that agency's full-year fiscal year 2027 appropriations bill first — which is already the plan for Military Construction and Veterans Affairs and for the Legislative Branch, both of which get full-year bills in the same package.",
+      },
+      {
+        question: "What happens if Congress does nothing by December 11, 2026?",
+        answer: "A lapse in appropriations begins on December 12, 2026 — a government shutdown. Under the Antideficiency Act, agencies must stop work that is not already funded or legally excepted. The last lapse, October 1 to November 12, 2025, ran 43 calendar days, the longest in U.S. history. Funded contract work generally continues during a lapse, but new awards, new task orders, option exercises, and incremental funding generally stop until money is restored.",
+      },
+      {
+        question: "Will my contract still get paid under a continuing resolution?",
+        answer: "If the money was already obligated on your contract, yes — those funds generally remain available and you are expected to keep performing. A CR does not cancel existing contracts. What changes is the flow of new money: agencies get their funding in smaller slices at last year's rate, so new awards slow down, option years may be exercised for shorter periods, and incrementally funded work can hit its funding ceiling sooner. Check how much of your contract is funded and through what date.",
+      },
+      {
+        question: "Can the government award new contracts during a CR?",
+        answer: "Almost never for genuinely new work. The current funding law bars agencies from starting any project or activity that was not funded in fiscal year 2026, and the Defense Department specifically may not start new production, raise production rates above fiscal year 2026 levels, or begin multi-year procurements. The exception is an anomaly — a provision in the CR itself that authorizes a specific new start or a higher rate, such as the missile and shipbuilding anomalies in this bill.",
+      },
+      {
+        question: "What happens to my option year under a CR?",
+        answer: "An option can only be exercised after the contracting officer determines that funds are available (FAR 17.207). Under a CR, the money for your option year may arrive late or in a smaller slice, so the option may be exercised late, for a shorter period, or not at all until full-year funding arrives. If your option date falls between December 12, 2026 and March 19, 2027, ask your contracting officer now whether the agency can exercise it before the CR expires — do not assume it will happen on schedule.",
+      },
+      {
+        question: "What is a CR anomaly, and which ones are in this bill?",
+        answer: "An anomaly is an exception written into the CR that lets an agency spend differently from last year's rate — usually to keep a production line alive or avoid contract renegotiation. This CR's defense anomalies include up to $1.171 billion for LRASM missile procurement, $967 million for JASSM-ER, $568 million for the Army's Maven Smart System, $2 billion for Pentagon cybersecurity and artificial intelligence, $300 million for classified Air Force activities, and about $22 billion in additional Navy shipbuilding funds, including an extra Virginia-class submarine.",
+      },
+      {
+        question: "What does the CR mean for military construction and VA contractors?",
+        answer: "Good news, relatively speaking: Military Construction and Veterans Affairs get a full-year fiscal year 2027 bill in the same package, not a CR. It provides $28.6 billion for military construction and family housing (over $8.8 billion above the fiscal year 2026 level) and $144.2 billion in discretionary funding for the Department of Veterans Affairs, including $123.4 billion for veterans' medical care. Construction and VA work funded by this bill is not hostage to the March 19 deadline.",
+      },
+      {
+        question: "What is the Senate doing — is there a competing funding bill?",
+        answer: "Yes. Senate leaders are pursuing a larger package that would carry the fiscal year 2027 defense authorization bill, a farm bill, and a reauthorization of FISA Section 702 foreign surveillance authority, along with funding. Its first procedural vote was postponed on Monday, December 7, and any Senate bill needs 60 votes to clear a filibuster. The House and Senate tracks have not been reconciled, and the House bill is designed so the Senate can keep working on its package while the government stays open.",
+      },
+      {
+        question: "What should my firm do this week?",
+        answer: "Audit obligated funding and dates, flag every option, renewal, and task order dated between December 12, 2026 and March 19, 2027, and ask your contracting officer about each one in writing before the December 11 deadline. The full five-step checklist is in the 'What to do this week' section above.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {

@@ -13,6 +13,7 @@ import SbaVeteranContractingGoal10PercentContent from "@/lib/blog/posts/sba-vete
 import MasRefresh34Content from "@/lib/blog/posts/gsa-mas-refresh-34";
 import SewipContractContent from "@/lib/blog/posts/sewip-contract";
 import HowToGetOnOasisPlusContent from "@/lib/blog/posts/how-to-get-on-oasis-plus";
+import ContinuingResolutionMarch2027Content from "@/lib/blog/posts/continuing-resolution-2026";
 
 export const dynamicParams = false;
 
@@ -28,6 +29,7 @@ const COMPONENTS: Record<string, React.ComponentType> = {
   "gsa-mas-refresh-34": MasRefresh34Content,
   "sewip-contract": SewipContractContent,
   "how-to-get-on-oasis-plus": HowToGetOnOasisPlusContent,
+  "continuing-resolution-2026": ContinuingResolutionMarch2027Content,
 };
 
 export async function generateStaticParams() {
