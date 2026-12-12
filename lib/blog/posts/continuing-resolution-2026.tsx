@@ -166,11 +166,11 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "How long does the December 2026 continuing resolution last?",
-    a: "Through March 19, 2027, if it becomes law. The CR amends the current funding law, P.L. 119-103, by replacing its December 11, 2026 expiration date with March 19, 2027. Funding for any agency ends sooner if Congress enacts that agency's full-year fiscal year 2027 appropriations bill first — which is already the plan for Military Construction and Veterans Affairs and for the Legislative Branch, both of which get full-year bills in the same package.",
+    a: "Through March 19, 2027. Congress passed the bill in December 2026 — the House 344–74 on December 9 and the Senate 82–14 on December 11 — and sent it to President Trump, who said he would sign it. The CR amends the current funding law, P.L. 119-103, by replacing its December 11, 2026 expiration date with March 19, 2027. Funding for any agency ends sooner if Congress enacts that agency's full-year fiscal year 2027 appropriations bill first — which is already the plan for Military Construction and Veterans Affairs and for the Legislative Branch, both of which get full-year bills in the same package.",
   },
   {
-    q: "What happens if Congress does nothing by December 11, 2026?",
-    a: "A lapse in appropriations begins on December 12, 2026 — a government shutdown. Under the Antideficiency Act, agencies must stop work that is not already funded or legally excepted. The last lapse, October 1 to November 12, 2025, ran 43 calendar days, the longest in U.S. history. Funded contract work generally continues during a lapse, but new awards, new task orders, option exercises, and incremental funding generally stop until money is restored.",
+    q: "Did the government shut down on December 12, 2026?",
+    a: "No. The Senate passed the continuing resolution 82–14 late on December 11, hours before funding expired, so the lapse that would have begun on December 12 did not happen. Had Congress done nothing, a lapse in appropriations — a government shutdown — would have begun that day. Under the Antideficiency Act, agencies must stop work that is not already funded or legally excepted. The last lapse, October 1 to November 12, 2025, ran 43 calendar days, the longest in U.S. history. Funded contract work generally continues during a lapse, but new awards, new task orders, option exercises, and incremental funding generally stop until money is restored.",
   },
   {
     q: "Will my contract still get paid under a continuing resolution?",
@@ -193,12 +193,12 @@ const FAQS: { q: string; a: string }[] = [
     a: "Good news, relatively speaking: Military Construction and Veterans Affairs get a full-year fiscal year 2027 bill in the same package, not a CR. It provides $28.6 billion for military construction and family housing (over $8.8 billion above the fiscal year 2026 level) and $144.2 billion in discretionary funding for the Department of Veterans Affairs, including $123.4 billion for veterans' medical care. Construction and VA work funded by this bill is not hostage to the March 19 deadline.",
   },
   {
-    q: "What is the Senate doing — is there a competing funding bill?",
-    a: "Yes. Senate leaders are pursuing a larger package that would carry the fiscal year 2027 defense authorization bill, a farm bill, and a reauthorization of FISA Section 702 foreign surveillance authority, along with funding. Its first procedural vote was postponed on Monday, December 7, and any Senate bill needs 60 votes to clear a filibuster. The House and Senate tracks have not been reconciled, and the House bill is designed so the Senate can keep working on its package while the government stays open.",
+    q: "What happened to the Senate's competing funding package?",
+    a: "It was set aside. Senate leaders had pursued a larger package carrying the fiscal year 2027 defense authorization bill, a farm bill, and a reauthorization of FISA Section 702 foreign surveillance authority alongside funding. In the end the Senate took up the House bill instead, advancing it 85–14 on December 11 and passing it 82–14 the same night, after a delay over an unrelated daylight-saving-time vote demand that was withdrawn following calls with President Trump and Majority Leader John Thune.",
   },
   {
     q: "What should my firm do this week?",
-    a: "Audit obligated funding and dates, flag every option, renewal, and task order dated between December 12, 2026 and March 19, 2027, and ask your contracting officer about each one in writing before the December 11 deadline. The full five-step checklist is in the 'What to do this week' section above.",
+    a: "Audit obligated funding and dates, flag every option, renewal, and task order dated between now and March 19, 2027, and ask your contracting officer about each one in writing. The shutdown deadline has passed, but CR limits — no new starts, options only with available funds — now govern the next three months. The full five-step checklist is in the 'What to do this week' section above.",
   },
 ];
 
@@ -206,40 +206,42 @@ export default function ContinuingResolutionMarch2027Content() {
   return (
     <div>
       <p className="mt-6 text-lg leading-relaxed text-slate-700">
-        The continuing resolution 2026 fight is coming down to the wire.
-        On December 8, the House Appropriations Committee released a bill
-        that would fund the federal government at fiscal year 2026 levels
-        through March 19, 2027 — and the House is expected to vote on it
-        today, December 9. Current funding expires on Friday, December 11.
-        If nothing passes, a lapse in appropriations begins on December 12,
-        and the government shuts down days before Christmas. For federal
-        contractors, the question is not whether the government stays open
-        in the abstract. It is which work keeps getting paid, which awards
-        slip, and what to do when an option year lands in the middle of a
-        stopgap.
+        The continuing resolution 2026 fight is over — Congress funded
+        the government through March 19, 2027, hours before the money
+        ran out. The House passed the bill 344–74 on December 9, and
+        the Senate cleared it 82–14 late on Friday, December 11, sending
+        it to President Trump, who had said he would sign it. A shutdown
+        that would have begun on December 12 was averted. For federal
+        contractors, the question now is not whether the government
+        stays open. It is which work keeps getting paid under a stopgap,
+        which awards slip, and what to do when an option year lands in
+        the middle of a continuing resolution.
       </p>
       <p className="mt-4 leading-relaxed text-slate-700">
         This guide answers that question from the bill text itself. Every
         dollar figure below comes from the legislation or the committee
         that wrote it, and every rule about what a CR does to your contract
-        comes from the regulation that governs it. Where the bill is still
-        just a proposal — and as of this writing, it is — the guide says so.
+        comes from the regulation that governs it. It was first published
+        on December 9, while the bill was still moving, and updated on
+        December 12 after the Senate vote.
       </p>
 
       <div className="mt-8 rounded-lg border border-amber-200 bg-amber-50 px-5 py-4">
         <p className="font-semibold text-amber-900">
-          Status as of the morning of December 9, 2026 — read this first
+          Status as of December 12, 2026 — read this first
         </p>
         <p className="mt-2 text-sm leading-relaxed text-amber-900">
-          The House is expected to vote today on the continuing resolution
-          to March 19, 2027, under suspension of the rules — a fast-track
-          process that needs a two-thirds majority to pass. The bill has
-          not been voted on yet, and it is not law. The Senate is pursuing
-          a separate, larger funding package, and the two tracks have not
-          been reconciled. Funding under the current law, P.L. 119-103,
-          expires at the end of Friday, December 11. Recheck the vote
-          result and the Senate&apos;s next move before relying on any
-          date in this guide.
+          Congress has passed the continuing resolution. The House
+          approved it 344–74 on December 9, and the Senate cleared it
+          82–14 late on December 11, a few hours before funding under
+          P.L. 119-103 expired at midnight. The bill went to President
+          Trump, who had said he would sign it; as of this update his
+          signature had not yet been reported. Once signed, most of
+          the government is funded at fiscal year 2026 levels through
+          March 19, 2027, and Military Construction–Veterans Affairs
+          and the Legislative Branch are funded for the full year,
+          through September 30, 2027. The December 12 shutdown did
+          not happen.
         </p>
       </div>
 
@@ -253,9 +255,9 @@ export default function ContinuingResolutionMarch2027Content() {
             March 19, 2027, plus two full-year FY2027 bills.
           </li>
           <li>
-            <strong>Deadline:</strong> current funding (P.L. 119-103)
-            expires December 11, 2026. A lapse begins December 12 if no
-            new law is enacted.
+            <strong>Deadline:</strong> the December 11, 2026 deadline
+            was met. The Senate passed the bill 82–14 hours before
+            funding expired, averting a December 12 lapse.
           </li>
           <li>
             <strong>Coverage:</strong> 10 of the 12 appropriations bills
@@ -273,8 +275,9 @@ export default function ContinuingResolutionMarch2027Content() {
             slips.
           </li>
           <li>
-            <strong>Status:</strong> House vote expected December 9,
-            2026. Not yet law as of this writing.
+            <strong>Status:</strong> passed by the House 344–74
+            (December 9) and the Senate 82–14 (December 11); sent to
+            President Trump, who said he would sign it.
           </li>
         </ul>
       </div>
@@ -1101,11 +1104,11 @@ export default function ContinuingResolutionMarch2027Content() {
       </ul>
       <p className="mt-8 text-sm leading-relaxed text-slate-500">
         This guide is general information about the December 2026
-        continuing resolution as of the morning of December 9, 2026. It is
-        not legal advice. The bill described here had not been voted on
-        when this guide was written — check the sources above, and the
-        current text on the House Appropriations Committee&apos;s site,
-        before acting on any date or figure. Funding rules, thresholds,
+        continuing resolution, first published December 9, 2026 and
+        updated December 12, 2026 after Congress passed the bill. It is
+        not legal advice — check the sources above, and the current
+        text on the House Appropriations Committee&apos;s site, before
+        acting on any date or figure. Funding rules, thresholds,
         and agency guidance change; the contracting officer for your
         contract is the authority on what happens to your work.
       </p>

@@ -577,9 +577,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "continuing-resolution-2026",
     title: "Continuing Resolution 2026: What the March 19, 2027 Extension Means for Federal Contractors",
     excerpt:
-      "Congress is about to fund the government through March 19, 2027 under a continuing resolution. This guide explains what the CR means for federal contractors — which work keeps getting paid, which awards slip, and what happens if the money lapses on December 12.",
+      "Congress passed the continuing resolution funding the government through March 19, 2027 — House 344–74, Senate 82–14 — averting a December 12 shutdown. This guide explains what the CR means for federal contractors: which work keeps getting paid, which awards slip, and how options work under a stopgap.",
     datePublished: "2026-12-09",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-12",
     readingMinutes: 20,
     tags: ["Continuing Resolution", "Government Shutdown", "Federal Contracts", "Golden Dome"],
     faqs: [
